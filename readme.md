@@ -9,7 +9,7 @@ pip install -r requirements.txt
 
 ## Usage
 ```bash
-python proj12.py
+python main.py
 ```
 
 Place your image as `dog.jpg` or edit `IMAGE_PATH` in the script.
